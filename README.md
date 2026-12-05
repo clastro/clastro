@@ -1,29 +1,38 @@
 # Sunghee Song
 
-Data scientist with 6 years in healthcare and enterprise ML — ECG and physiological
-time-series, multimodal models, and LLM agents. Currently based in Seoul.
+Data scientist, 6 years across healthcare and enterprise ML. I build models for settings
+where a wrong answer is costly, and the checks that show whether they work. Currently based
+in Seoul.
 
 ## What I work on
 
-- **Physiological signal ML** — ECG arrhythmia and pre-VF prediction, signal quality, waveform delineation
-- **Multimodal health models** — signal, text and imaging fusion, generative report writing
-- **LLM agents and evaluation** — tool-use trajectories, deterministic graders and LLM-as-judge
+- **ECG and physiological time-series**: arrhythmia and pre-VF prediction, signal quality,
+  waveform delineation. Model work that went through software medical device clearance.
+- **LLM data agents**: an in-house agent that answers product questions from a `dbt` single
+  source of truth (semantic models and metrics). I design its data foundation and the
+  analysis rules it follows, and I keep its answers correct.
+- **Verification**: leakage checks, cohort and causal design, and replaying the same question
+  before and after a fix.
 
 ## Selected work
 
 | Project | What it shows |
 | --- | --- |
-| [VF-Detection-Transformers-MIT-BIH](https://github.com/clastro/VF-Detection-Transformers-MIT-BIH) | Transformer over 20-second ECG windows, 30–180 min before VF onset (MIT-BIH SDDB / NSDB) |
-| [Signal-Processing](https://github.com/clastro/Signal-Processing) | ECG preprocessing — bandpass and baseline filtering, transformations, energy features |
-| `agent-eval-harness` *(in progress)* | Grading agent trajectories; judge–human agreement study |
-| `ecg-report-generation` *(in progress)* | ECG to clinical text generation on public data |
+| [VF-Detection-Transformers-MIT-BIH](https://github.com/clastro/VF-Detection-Transformers-MIT-BIH) | Transformer over 20-second ECG windows, 30 to 180 minutes before VF onset (MIT-BIH SDDB / NSDB) |
+| [Signal-Processing](https://github.com/clastro/Signal-Processing) | ECG preprocessing: bandpass and baseline filtering, transformations, energy features |
 
 ## Recognition
 
-- **1st place, Grand Prize** — HIRA Big Data Startup Competition 2024 (multimodal healthcare platform)
-- Merged into [NeuroKit](https://github.com/neuropsychology/NeuroKit/pull/775) — edge case fix in `ecg_delineate()`
-- Top 4% (5th place) — DACON StarCraft II action data analysis, 2020
+- **Grand Prize (1st place), Ministry of Health and Welfare Award**: HIRA Big Data Startup
+  Competition 2024, team lead
+- **Co-first author, Journal of the American Heart Association (2024)**: serial 12-lead ECG
+  model for atrial fibrillation prediction, later approved by Korea's MFDS as a software
+  medical device (2025)
+- **Merged into [NeuroKit](https://github.com/neuropsychology/NeuroKit/pull/775)**: edge case
+  fix in `ecg_delineate()`
+- **Top 5% (5th place)**: DACON StarCraft II action data analysis, 2020
 
 ## Also
 
 - LinkedIn: [linkedin.com/in/clastro](https://www.linkedin.com/in/clastro)
+- ORCID: [0000-0001-6225-2412](https://orcid.org/0000-0001-6225-2412)
