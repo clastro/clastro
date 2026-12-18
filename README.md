@@ -18,6 +18,7 @@ in Seoul.
 
 | Project | What it shows |
 | --- | --- |
+| [semantic-data-agent](https://github.com/clastro/semantic-data-agent) | A data agent built end to end on synthetic data: dbt + MetricFlow metrics, a prediction model served as a metric, analysis rules, a validated drill-down, objection checks before a cause is stated, and replay-based evaluation |
 | [VF-Detection-Transformers-MIT-BIH](https://github.com/clastro/VF-Detection-Transformers-MIT-BIH) | Transformer over 20-second ECG windows, 30 to 180 minutes before VF onset (MIT-BIH SDDB / NSDB) |
 | [Signal-Processing](https://github.com/clastro/Signal-Processing) | ECG preprocessing: bandpass and baseline filtering, transformations, energy features |
 
